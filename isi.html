@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Isi Pojokku</title>
+    <!-- css buat ngatur warna dan tata letak -->
+    <style>
+        body {
+            background: #f7f1f2;
+            color: #222;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background: #6b1d2f;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+        .menu {
+            background: #4b1220;
+            text-align: center;
+            padding: 10px;
+        }
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .konten {
+            width: 85%;
+            max-width: 780px;
+            margin: 20px auto;
+        }
+        .box {
+            background: white;
+            border: 1px solid #dfc5cb;
+            padding: 16px;
+            margin-bottom: 16px;
+            border-radius: 6px;
+        }
+        h2 {
+            color: #6b1d2f;
+            margin-top: 0;
+        }
+        /* ngatur ukuran foto biar pas */
+        .foto {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 6px;
+            float: left;
+            margin-right: 14px;
+            margin-bottom: 8px;
+        }
+        /* bersihin float biar kotak ga berantakan */
+        .clear {
+            clear: both;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+        }
+        th, td {
+            border: 1px solid #c6abb2;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background: #6b1d2f;
+            color: white;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 7px;
+            margin-top: 4px;
+            margin-bottom: 10px;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background: #6b1d2f;
+            color: white;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .footer {
+            background: #4b1220;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- judul atas halaman -->
+    <div class="header">
+        <h1>Tentang aku</h1>
+        <p>Catatan, daftar hal disuka, dan arsip kecil</p>
+    </div>
+
+    <!-- link pindah ke halaman depan atau bagian tertentu -->
+    <div class="menu">
+        <a href="index.html">Depan</a>
+        <a href="#catatan">Catatan</a>
+        <a href="#list">List</a>
+        <a href="#tabel">Arsip</a>
+        <a href="#media">Media</a>
+        <a href="#form">Pesan</a>
+    </div>
+
+    <div class="konten">
+
+        <!-- bagian perkenalan dan foto -->
+        <div class="box" id="catatan">
+            <h2>Ini Aku</h2>
+            <img src="gambar/gambar1.jpeg" alt="foto" class="foto">
+            <p>
+                Halo, selamat datang di <b>Diary ku</b>. Kenalin nama aku Fadhila Assgaf biasanya di panggil <mark>Dhila.</mark> Halaman ini dibuat buat nyimpen <strong>hal-hal yang lagi disuka</strong> sama cerita santai sehari-hari yang kadang <i>random</i>.
+            </p>
+            <p>
+                Walaupun aktivitas kadang <em>padat banget</em>, tetap harus <u>jalan terus</u> dan nikmatin hal kecil di sekitar.
+            </p>
+            <p>
+                Instagram aku: <a href="https://www.instagram.com/faadhla_?evlk=MWEwamVpZGN1MzFuZQ==" target="_blank">Klik di sini</a>
+            </p>
+            <div class="clear"></div>
+        </div>
+
+        <!-- bagian daftar favorit dan jadwal -->
+        <div class="box" id="list">
+            <h2>Catatanku</h2>
+
+            <h3>Favorit Akhir-akhir Ini</h3>
+            <!-- list bernomor -->
+            <ol>
+                <li>Dengerin lagu lagu buat nemenin belajar</li>
+                <li>Nonton hello jado buat nemenin makan</li>
+                <li>scroll tiktok </li>
+            </ol>
+
+            <h3>jadwal pelajaran ku</h3>
+            <!-- list bullet -->
+            <ul>
+                <li>SENIN : BNG, TLJ, KTKJ</li>
+                <li>SELASA : MTK, PABP, SJR, BJW</li>
+                <li>RABU : BJP, BNG, KTKJ</li>
+                <li>KAMIS : KIK, POR, PPS, BIN</li>
+                <li>JUMAT : KTKJ, KIK</li>
+            </ul>
+        </div>
+
+        <!-- tabel wishlist -->
+        <div class="box" id="tabel">
+            <h2>Wishlist ku</h2>
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Keinginan</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>bisa sukses</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>bisa keliling dunia lihat pemandangan</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>nanti bisa punya kebun sayur dan buah sendiri terus panen panen</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- pemutar video dan audio -->
+        <div class="box" id="media">
+            <h2>Video &amp; Audio</h2>
+
+            <h3>Video Pendek</h3>
+            <video controls width="340">
+                <source src="vidio.mp4" type="video/mp4">
+                Browser tidak mendukung video.
+            </video>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Browser tidak mendukung audio.
+            </audio>
+        </div>
+
+        <!-- bagian formulir -->
+        <div class="box" id="form">
+            <h2>Salam Hangat</h2>
+            <!-- ngarahin data form ke formspree biar masuk ke gmail -->
+            <form action="https://formspree.io/f/mkjrakan" method="POST">
+                <label>Nama</label>
+                <input type="text" name="nama" placeholder="Nama kamu" required>
+
+                <label>Email</label>
+                <input type="email" name="email" placeholder="nama@gmail.com" required>
+
+                <label>Topik</label>
+                <select name="topik">
+                    <option value="salam">Salam</option>
+                    <option value="lagu">Rekomendasi lagu</option>
+                    <option value="cerita">Cerita singkat</option>
+                </select>
+
+                <label>Pesan</label>
+                <textarea name="pesan" rows="4" placeholder="Tulis pesan..." required></textarea>
+
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
+
+    <!-- bagian bawah halaman -->
+    <div class="footer">
+        Praktikum HTML - Tentang aku
+    </div>
+
+</body>
+</html>
